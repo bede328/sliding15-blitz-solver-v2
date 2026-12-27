@@ -76,6 +76,7 @@ DMANH = bytes(
 
 
 def solve(board):
+    # Bucket A*: deepest-first within each f value.
     T0, T1, T2, T3, T4, T5, T6, T7, T8 = TABS
     pos = [0] * 16
     state = 0
